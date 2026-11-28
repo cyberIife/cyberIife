@@ -4,8 +4,8 @@
 
 [<3](https://rentry.co/jaIbertz)
 
-<img src="https://github.com/user-attachments/assets/e562b3a5-df2d-4513-9fb7-fa574eca2004" width="1200" alt="Logo">
+<img src="https://github.com/user-attachments/assets/fd09bb0e-a298-48ed-a451-37177bde3d04" width="1200" alt="Logo">
 
-<img src="https://github.com/user-attachments/assets/031470de-f064-4e59-a0ff-f5a2bd9d536b" width="500" height=“500” alt="Logo">
+<img src="https://github.com/user-attachments/assets/78bd90ee-5aae-4d07-b01c-fbeb5aba1604" width="500" height=“500” alt="Logo">
 　
-<img src="https://github.com/user-attachments/assets/b0d95744-f1c8-41de-b38a-d9013a9b05d4" width="1200" alt="Logo">
+<img src="https://github.com/user-attachments/assets/1a8224ef-175b-4478-bf71-fa11c79faae5" width="1200" alt="Logo">
