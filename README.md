@@ -1,8 +1,10 @@
 <div align="center">
 
-[𝑎ta](https://superinlove.atabook.org) 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠  󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠    󠀠󠀠󠀠 󠀠󠀠󠀠 [𝑟entry](https://rentry.co/ssuperinlove)
+[.₀₁](https://superinlove.atabook.org) 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠  󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠 󠀠󠀠󠀠    󠀠󠀠󠀠 󠀠󠀠󠀠 [.₀₂](https://rentry.co/ssuperinlove)
 
-[<3](https://rentry.co/jaIbertz)
+[    
+      ㅤ♡
+     ](https://rentry.co/jaIbertz)
 
 <img src="https://github.com/user-attachments/assets/fd09bb0e-a298-48ed-a451-37177bde3d04" width="1200" alt="Logo">
 
